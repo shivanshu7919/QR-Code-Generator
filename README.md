@@ -1,4 +1,4 @@
-# QR Studio Pro
+# QR Studio
 
 A client-side QR code generator built with React, Vite, Tailwind CSS, and `qr-code-styling`. Generate scannable, styled QR codes with custom logos, preset themes, and presentation frames—all directly in the browser.
 
